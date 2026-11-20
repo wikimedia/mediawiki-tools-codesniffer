@@ -21,6 +21,7 @@ class SuperGlobalsUsageSniff implements Sniff {
 		'$_POST' => true,
 		'$_GET' => true,
 		'$_FILES' => true,
+		'$_COOKIE' => true,
 	];
 
 	/**
